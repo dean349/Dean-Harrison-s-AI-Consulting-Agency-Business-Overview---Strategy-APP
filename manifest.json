@@ -1,0 +1,18 @@
+{
+  "name": "Dean Harrison AI Consulting",
+  "short_name": "DH AI",
+  "description": "Strategic AI consultancy and fractional revenue leadership for small to mid-cap businesses.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b1f3b",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
